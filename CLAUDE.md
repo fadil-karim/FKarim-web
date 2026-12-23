@@ -79,14 +79,17 @@ requested deliberately.
 - `public/downloads/` holds files that YouTube descriptions and other sites link to.
   Never rename or move one: the outside links depend on the exact path. The
   Grasshopper script there came from the old RevitTurboCharger site.
-- The reading list mirrors basilicalabs.ai/reading.html; new books go in both.
+- The reading list mirrors basilicalabs.ai/reading.html; new books go in both, desk
+  and shelf alike. That page is in the fadil-karim/BasilicaLabs.AI repo, where the
+  counts are typed by hand: three in `reading.html` (description, entries, footer
+  band) and one each in `index.html` and `stocks.html`.
 - App, website and writing descriptions come from the owner or from the pages
   they link to (visualneuroscience.ai and its App Store listing, basilicalabs.ai,
   pocketuniversity.ai, fkarimdesign.com) - check the source before changing a claim.
 - Only Visual Neuroscience Anatomy is on the App Store. Vocab Cards (vocabcards.app)
   and Business Numbers (businessnumbers.app) are live on the web, with "App Store ·
   soon" until they are listed; Visual Neuroscience's Vision Pro button is "soon" too.
-- The owner's GitHub is github.com/fadil-karim. The Basilica sites link to
+- The owner's GitHub is github.com/fadil-karim. Older pages linked to
   github.com/ottomanlabsai, which GitHub's user search does not find - don't copy it.
 - The Graphic design portfolio shows four empty frames until the owner sends the
   pieces; to hang one, put an `<img>` in a `.frame` and drop its `.no` label.
@@ -99,3 +102,4 @@ requested deliberately.
 | v1.1 | Three apps, two websites and a new desk | The Apps section now carries Visual Neuroscience Anatomy, Vocab Cards and Business Numbers, with Visual Neuroscience live on the web and iOS and the other two marked as coming soon, and a new Websites section beneath it points to BasilicaLabs.AI and PocketUniversity.AI. The Odyssey, Money and the Warren Buffett book join the shelf as finished, and Che and Good Strategy Bad Strategy now sit on the desk. |
 | v1.2 | Websites, channels and a wall of empty frames | FKarim Design joins the websites, a new Channels section gathers GitHub, both YouTube channels and LinkedIn, and a graphic design portfolio now closes the page with its frames hung and waiting for the work. Vocab Cards and Business Numbers open on the web with the App Store to follow, the GitHub links point to the right account, and the menu sits neatly on a phone. |
 | v1.3 | The family types script is downloadable again | The Grasshopper script from the Revit family types video, lost when the old RevitTurboCharger site went offline, can be downloaded from this site again, so the video has a working link once more. |
+| v1.4 | The Psychology of Money joins the desk | The Psychology of Money takes its place on the desk beside Che and Good Strategy Bad Strategy, so the homepage shows all three books being read now. |
