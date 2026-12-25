@@ -83,6 +83,9 @@ requested deliberately.
   and shelf alike. That page is in the fadil-karim/BasilicaLabs.AI repo, where the
   counts are typed by hand: three in `reading.html` (description, entries, footer
   band) and one each in `index.html` and `stocks.html`.
+- Years with nothing finished are listed as None on both: an `<li class="gap">` here,
+  a year plate over a plain `.box` there. They are not volumes, so they stay out of
+  every count.
 - App, website and writing descriptions come from the owner or from the pages
   they link to (visualneuroscience.ai and its App Store listing, basilicalabs.ai,
   pocketuniversity.ai, fkarimdesign.com) - check the source before changing a claim.
@@ -103,3 +106,4 @@ requested deliberately.
 | v1.2 | Websites, channels and a wall of empty frames | FKarim Design joins the websites, a new Channels section gathers GitHub, both YouTube channels and LinkedIn, and a graphic design portfolio now closes the page with its frames hung and waiting for the work. Vocab Cards and Business Numbers open on the web with the App Store to follow, the GitHub links point to the right account, and the menu sits neatly on a phone. |
 | v1.3 | The family types script is downloadable again | The Grasshopper script from the Revit family types video, lost when the old RevitTurboCharger site went offline, can be downloaded from this site again, so the video has a working link once more. |
 | v1.4 | The Psychology of Money joins the desk | The Psychology of Money takes its place on the desk beside Che and Good Strategy Bad Strategy, so the homepage shows all three books being read now. |
+| v1.5 | The quiet years join the reading list | The reading list now runs unbroken from 2006 to 2026: the years when nothing was finished are listed too, each marked None. |

@@ -52,7 +52,9 @@ Everything under `/assets/` is cached for a year. After changing `styles.css` or
   `w-1` to `w-4`. `w-4` is the "intentionally left blank" slot for the next piece.
 - **A book**: add one `<li>` at the top of `#shelf` (most recent first). The counts and
   filter tabs update themselves, and the subject in `.lc` drives the filters. The same
-  list lives on basilicalabs.ai/reading.html, so add new books there too.
+  list lives on basilicalabs.ai/reading.html, so add new books there too. A year with
+  nothing finished has one `<li class="gap">` saying None; delete it if a book is added
+  to that year.
 - **A portfolio piece**: put an `<img>` inside one of the `.frame`s in `#portfolio` and
   remove its `.no` label. For more frames, add a `.frame` with `f-portrait`,
   `f-landscape` or `f-square`.

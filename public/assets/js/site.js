@@ -84,6 +84,9 @@
   var shelf = document.getElementById('shelf');
   if(shelf){
     var rows = [].slice.call(shelf.children);
+    /* a year with nothing finished has a row of its own ("None"); it is not a volume */
+    function isGap(r){ return r.classList.contains('gap'); }
+    var books = rows.filter(function(r){ return !isGap(r); });
     var tabs = [].slice.call(document.querySelectorAll('.tab[data-filter]'));
     var more = document.getElementById('shelfMore');
     var moreLabel = more ? more.querySelector('.lbl') : null;
@@ -116,23 +119,28 @@
     tabs.forEach(function(t){
       var key = t.getAttribute('data-filter');
       var c = t.querySelector('.n');
-      if(c) c.textContent = rows.filter(function(r){ return matches(r, key); }).length;
+      if(c) c.textContent = books.filter(function(r){ return matches(r, key); }).length;
     });
     [].forEach.call(document.querySelectorAll('[data-count="read"]'), function(el){
-      el.textContent = rows.length;
+      el.textContent = books.length;
     });
 
     function render(){
       var total = 0, shown = 0;
+      var folded = !expanded && books.length > FOLD;
       rows.forEach(function(r){
+        if(isGap(r)){          /* empty years belong to the whole shelf, not to one subject */
+          r.hidden = active !== 'all' || (folded && total >= FOLD);
+          return;
+        }
         var ok = matches(r, active);
         if(ok) total++;
-        var visible = ok && (active !== 'all' || expanded || total <= FOLD);
+        var visible = ok && (active !== 'all' || !folded || total <= FOLD);
         r.hidden = !visible;
         if(visible) shown++;
       });
       if(more){
-        more.hidden = active !== 'all' || rows.length <= FOLD;
+        more.hidden = active !== 'all' || books.length <= FOLD;
         more.setAttribute('aria-expanded', expanded ? 'true' : 'false');
         if(moreLabel) moreLabel.textContent = expanded ? 'Fold the shelf' : 'Show the full shelf';
       }
@@ -140,7 +148,7 @@
         var tab = tabs.filter(function(t){ return t.getAttribute('data-filter') === active; })[0];
         var name = tab ? tab.firstChild.textContent.trim().toLowerCase() : '';
         status.textContent = active === 'all'
-          ? shown + ' of ' + rows.length + ' volumes · most recent first'
+          ? shown + ' of ' + books.length + ' volumes · most recent first'
           : shown + ' ' + (shown === 1 ? 'volume' : 'volumes') + ' in ' + name;
       }
     }
